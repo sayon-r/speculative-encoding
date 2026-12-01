@@ -1,0 +1,8 @@
+upstream/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# large outputs
+*.pt
+*.safetensors
